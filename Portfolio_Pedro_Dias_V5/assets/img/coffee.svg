@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 820" role="img" aria-label="Ilustracao de embalagem de cafe e xicara artesanal">
+<defs>
+<linearGradient id="bg" x2=".7" y2="1"><stop stop-color="#f2ce97"/><stop offset="1" stop-color="#ba653e"/></linearGradient><linearGradient id="bag" x2="1" y2=".2"><stop stop-color="#a9502d"/><stop offset=".17" stop-color="#da8c50"/><stop offset=".7" stop-color="#c57239"/><stop offset="1" stop-color="#864022"/></linearGradient><linearGradient id="side" x2="1" y2=".2"><stop stop-color="#a34d2c"/><stop offset="1" stop-color="#69371f"/></linearGradient><linearGradient id="paper" x2="1" y2="1"><stop stop-color="#fff4d9"/><stop offset="1" stop-color="#dec39a"/></linearGradient><linearGradient id="cup" x2="0" y2="1"><stop stop-color="#f6e2bd"/><stop offset=".5" stop-color="#e3c393"/><stop offset="1" stop-color="#ad754c"/></linearGradient><radialGradient id="coffee"><stop stop-color="#70432a"/><stop offset=".8" stop-color="#392016"/><stop offset="1" stop-color="#8b522e"/></radialGradient><filter id="shadow"><feGaussianBlur stdDeviation="22"/></filter><filter id="noise"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="960" height="820" fill="url(#bg)"/><path d="M0 585L960 485V820H0Z" fill="#a75d38" opacity=".3"/><path d="M0 0H960V465L0 290Z" fill="#ffe4b2" opacity=".13"/>
+<ellipse cx="507" cy="733" rx="365" ry="59" fill="#492313" opacity=".32" filter="url(#shadow)"/>
+<!-- coffee bag -->
+<path d="M321 128L594 112L679 162L651 645L365 696L293 650Z" fill="url(#side)"/>
+<path d="M321 128L594 112L619 161L599 646L365 696L293 650L304 179Z" fill="url(#bag)"/>
+<path d="M321 128L594 112L619 161L304 179Z" fill="#b16c42"/>
+<path d="M316 146L603 128M311 158L609 141" stroke="#efd19e" stroke-opacity=".43" stroke-width="3"/><path d="M303 194L319 640L365 696M595 179L579 646" fill="none" stroke="#793d22" stroke-opacity=".42" stroke-width="3"/>
+<path d="M324 225L582 207L574 548L337 581Z" fill="url(#paper)"/>
+<g transform="translate(345 254) skewY(-5)" fill="#35291f"><text font-family="Georgia,serif" font-size="18" letter-spacing="4">CAFÉS ESPECIAIS</text><text y="78" font-family="Georgia,serif" font-size="57" letter-spacing="-4">origem.</text><path d="M0 102H205" stroke="#35291f" stroke-width="1"/><path d="M38 190Q35 150 87 145Q112 119 151 137Q183 149 187 188Q164 214 106 218Q58 220 38 190Z" fill="#bf7445"/><path d="M100 152Q79 168 112 183T103 211M72 161Q91 175 81 199M145 153Q125 169 150 190" stroke="#efe0ba" stroke-width="3" fill="none"/><text y="250" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">TORRA MÉDIA · 250 G</text><text y="276" font-family="Georgia,serif" font-size="16">Chocolate • caramelo • laranja</text></g>
+<!-- cup and saucer -->
+<ellipse cx="735" cy="698" rx="169" ry="52" fill="#44251a" opacity=".35" filter="url(#shadow)"/><ellipse cx="735" cy="675" rx="166" ry="52" fill="#c29c71"/><ellipse cx="735" cy="662" rx="166" ry="49" fill="#efdfbb"/><ellipse cx="735" cy="661" rx="132" ry="33" fill="#bf986b"/><ellipse cx="735" cy="659" rx="123" ry="29" fill="#e4cba1"/>
+<path d="M828 537Q922 510 909 581Q897 637 823 617" fill="none" stroke="#93623f" stroke-width="29"/><path d="M829 532Q909 508 901 578Q890 621 826 613" fill="none" stroke="#e7cb9e" stroke-width="19"/>
+<path d="M610 543Q623 646 681 659Q736 675 788 654Q840 632 854 543Z" fill="url(#cup)"/><ellipse cx="732" cy="542" rx="122" ry="45" fill="#f9ebce"/><ellipse cx="732" cy="542" rx="110" ry="36" fill="url(#coffee)"/>
+<path d="M691 537Q705 524 732 540Q761 522 776 537Q785 548 732 561Q680 547 691 537Z" fill="#d3a574"/><path d="M708 540Q733 547 753 538M716 549Q733 554 744 547" stroke="#f0d2a6" stroke-width="3" fill="none"/>
+<!-- beans -->
+<g fill="#573222" stroke="#75472a" stroke-width="2"><g transform="translate(215 698) rotate(-18)"><ellipse rx="21" ry="13"/><path d="M0-12Q-8 0 0 12" stroke="#c68b59" fill="none"/></g><g transform="translate(270 727) rotate(36)"><ellipse rx="19" ry="12"/><path d="M0-11Q-7 0 0 11" stroke="#c68b59" fill="none"/></g><g transform="translate(190 743) rotate(65)"><ellipse rx="18" ry="11"/><path d="M0-10Q-5 0 0 10" stroke="#c68b59" fill="none"/></g></g>
+<rect width="960" height="820" filter="url(#noise)" opacity=".075" style="mix-blend-mode:multiply"/>
+</svg>

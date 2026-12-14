@@ -1,0 +1,44 @@
+PEDRO DIAS  |  PORTFÓLIO V5
+===========================
+
+Como abrir
+
+Extraia todo o ZIP e abra o index.html da pasta principal no navegador.
+O site inclui as imagens e as fontes. A conexão com a internet é necessária para
+abrir o WhatsApp e outros serviços externos.
+
+Contato e orçamento
+
+Os contatos estão configurados em assets/js/config.js.
+WhatsApp  (34) 99678-9878
+E-mail    uaiupsolucoestecnologicas@gmail.com
+
+O botão da abertura leva ao WhatsApp. Para pedir um orçamento específico,
+selecione um dos seis serviços. O formulário prepara uma mensagem e abre
+o WhatsApp para que a pessoa confira e confirme o envio. O site não armazena
+os dados do formulário.
+
+Para trocar o número, edite o campo whatsapp usando somente os dígitos do
+código do país, DDD e telefone. O campo email controla o endereço de contato.
+Se o campo whatsapp estiver vazio, os pedidos serão preparados por e-mail.
+O campo instagram aceita o endereço completo do perfil e é opcional.
+
+Projetos de demonstração
+
+Vértice   • Arquitetura e interiores, com formulário de briefing.
+Origem    • Cafeteria, com filtro de cardápio e simulação de reserva.
+Nexo      • Consultoria, com painel ilustrativo e formulário demonstrativo.
+Forma     • Catálogo com busca, filtros, ordenação e lista de interesse.
+
+Os projetos, as marcas e os dados são fictícios. Os formulários internos das
+demonstrações não enviam dados. A lista de interesse não realiza compras.
+
+Personalização e hospedagem
+
+O index.html contém os textos e as seções da página principal.
+O visual está em assets/css/main.css. Os scripts do portfólio ficam em
+assets/js/main.js e assets/js/motion.js. Os projetos estão em demos.
+Os arquivos das fontes e as licenças SIL Open Font License ficam em assets/fonts.
+
+Para hospedar, use o index.html e as pastas assets e demos na raiz do site,
+preservando a estrutura interna. Este guia não precisa ir para o servidor.

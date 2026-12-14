@@ -1,0 +1,1 @@
+(()=>{const buttons=document.querySelectorAll('[data-filter]');buttons.forEach(btn=>btn.addEventListener('click',()=>{buttons.forEach(b=>{b.classList.toggle('active',b===btn);b.setAttribute('aria-pressed',String(b===btn));});document.querySelectorAll('[data-cat]').forEach(item=>item.hidden=btn.dataset.filter!=='all'&&item.dataset.cat!==btn.dataset.filter);}));})();
